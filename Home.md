@@ -1,7 +1,7 @@
-# John Deere Tractor Pulling PC
+# Tractor Pulling PC
 
 
-I have noticed that there are little to no 3D tractor pulling games for PC. That is why I am here to help. I have assembled a game in Unity Personal Edition in which you can participate in a tractor pull in a John Deere tractor.
+I have noticed that there are little to no 3D tractor pulling games for PC. That is why I am here to help. I have assembled a game in Unity Personal Edition in which you can participate in a realistic tractor pull.
 
 
-Please note that I have yet to get a license from John Deere.
+Please note that I have yet to get licenses from John Deere, Case IH, New Holland, and AGCO.
