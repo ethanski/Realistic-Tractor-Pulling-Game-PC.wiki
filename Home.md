@@ -6,4 +6,4 @@ I have noticed that there are little to no 3D tractor pulling games for PC. That
 Please wait patiently for the demo release on this page.
 
 
-Please note that I have yet to get licenses from John Deere, Case IH, New Holland, and AGCO.
+(Note that I have yet to get licenses from John Deere, Case IH, New Holland, and AGCO.)
