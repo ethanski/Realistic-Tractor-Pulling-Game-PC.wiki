@@ -7,5 +7,6 @@ I have noticed that there are little to no 3D tractor pulling games for PC. That
 
 Please wait patiently for the demo release on this page.
 
+![Case IH Superstock](https://www.dropbox.com/s/1ccvbdlp4w28q03/tp1.png?dl=0)
 
 (Note that I have yet to get licenses from John Deere, Case IH, New Holland, and AGCO.)
